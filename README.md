@@ -6,7 +6,7 @@ I'm a passionate developer focused on building robust and scalable web applicati
 
 ### 🌱 About Me
 
-* 🎓 I am a **Pre-Final Year Undergraduate** actively seeking a **Fast Track Internship** in Software Development or a related engineering field.
+* 🎓 I am a **Final Year Undergraduate** actively seeking a Opportunities in Software Development or a related engineering field.
 * 💡 My passion lies in the **practical application of technology**, focusing on building **full-stack, scalable applications** that solve real-world problems.
 * 💻 Proficient in developing high-performance code and committed to continuous learning in the latest frameworks.
 * 🤝 I am always open to **collaborations** on innovative projects, especially those involving the MERN stack or AI/ML components.
