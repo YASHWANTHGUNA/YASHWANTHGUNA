@@ -3,6 +3,7 @@
 ### 💻 Aspiring Full Stack Developer & Scalable Web Enthusiast
 
 I'm a passionate developer focused on building robust and scalable web applications. I thrive on learning new technologies and implementing clean architecture in every project.
+Email: mail2yashwanth2004@gmail.com
 
 ### 🌱 About Me
 
